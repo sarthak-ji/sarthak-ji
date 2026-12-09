@@ -1,4 +1,4 @@
-<img src="sarthak-ji/github-header-banner.png" alt="Banner" width="100%" />
+<img src="github-header-banner.png" alt="Banner" width="100%" />
 
 ## 📌 About Me
 - 🚀 I'm a Full-Stack Developer focused on building scalable and user-friendly web applications.
